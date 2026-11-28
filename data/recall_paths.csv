@@ -1,0 +1,7 @@
+workload_session,loaded_skill,searched_sessions,skills_list_typed_into_shell,reread_earlier_files
+A_retention,False,False,False,False
+B_funnel,True,False,False,True
+C_retention_again,False,False,False,True
+D_anomaly,False,False,False,False
+E_funnel_again,False,False,True,True
+F_summary,False,True,False,True

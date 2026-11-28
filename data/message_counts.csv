@@ -1,0 +1,4 @@
+role,rows_all,visible_rows,logical_messages,live_rows,archived_rows,rewound_rows
+assistant,415,239,208,97,142,176
+tool,417,243,206,88,155,174
+user,45,41,41,11,30,4

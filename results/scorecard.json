@@ -1,0 +1,596 @@
+{
+  "workload": {
+    "sessions": 6,
+    "turns": 13,
+    "timed_out_turns": 0,
+    "hermes_sessions_in_window": 6
+  },
+  "overcount": {
+    "by_role": [
+      {
+        "role": "assistant",
+        "insights_counts": 415,
+        "logical": 208,
+        "archived_copies": 142,
+        "rewound": 176,
+        "ratio": 2.0
+      },
+      {
+        "role": "tool",
+        "insights_counts": 417,
+        "logical": 206,
+        "archived_copies": 155,
+        "rewound": 174,
+        "ratio": 2.02
+      },
+      {
+        "role": "user",
+        "insights_counts": 45,
+        "logical": 41,
+        "archived_copies": 30,
+        "rewound": 4,
+        "ratio": 1.1
+      }
+    ],
+    "by_tool": [
+      {
+        "tool": "terminal",
+        "insights_counts": 152,
+        "logical": 69,
+        "ratio": 2.2
+      },
+      {
+        "tool": "execute_code",
+        "insights_counts": 116,
+        "logical": 54,
+        "ratio": 2.15
+      },
+      {
+        "tool": "patch",
+        "insights_counts": 44,
+        "logical": 25,
+        "ratio": 1.76
+      },
+      {
+        "tool": "read_file",
+        "insights_counts": 44,
+        "logical": 21,
+        "ratio": 2.1
+      },
+      {
+        "tool": "write_file",
+        "insights_counts": 34,
+        "logical": 13,
+        "ratio": 2.62
+      },
+      {
+        "tool": "skill_manage",
+        "insights_counts": 10,
+        "logical": 5,
+        "ratio": 2.0
+      },
+      {
+        "tool": "browser_exec",
+        "insights_counts": 5,
+        "logical": 3,
+        "ratio": 1.67
+      },
+      {
+        "tool": "tool_call",
+        "insights_counts": 5,
+        "logical": 3,
+        "ratio": 1.67
+      },
+      {
+        "tool": "skill_view",
+        "insights_counts": 3,
+        "logical": 2,
+        "ratio": 1.5
+      },
+      {
+        "tool": "search_files",
+        "insights_counts": 2,
+        "logical": 1,
+        "ratio": 2.0
+      },
+      {
+        "tool": "skills_list",
+        "insights_counts": 2,
+        "logical": 1,
+        "ratio": 2.0
+      }
+    ],
+    "total_insights": 877,
+    "total_logical": 455,
+    "ratio": 1.93
+  },
+  "loop": [
+    {
+      "task": "weekly retention table",
+      "first_session": "A_retention",
+      "repeat_session": "C_retention_again",
+      "captured_skills_by_agent": [],
+      "skills_appeared_before_repeat": [],
+      "memory_writes_in_first": 0,
+      "explicit_save_asked": false,
+      "skills_loaded_in_repeat": [],
+      "recalled_saved_skill": false,
+      "first_turn": {
+        "first": {
+          "tool_calls": 25,
+          "seconds": 661
+        },
+        "repeat": {
+          "tool_calls": 14,
+          "seconds": 270
+        }
+      },
+      "session_tokens": {
+        "first": 916786,
+        "repeat": 1904527
+      },
+      "repeat_vs_first_tool_calls": 0.56,
+      "repeat_vs_first_seconds": 0.41
+    },
+    {
+      "task": "weekly signup funnel",
+      "first_session": "B_funnel",
+      "repeat_session": "E_funnel_again",
+      "captured_skills_by_agent": [
+        "weekly-funnel"
+      ],
+      "skills_appeared_before_repeat": [],
+      "memory_writes_in_first": 0,
+      "explicit_save_asked": true,
+      "skills_loaded_in_repeat": [],
+      "recalled_saved_skill": false,
+      "first_turn": {
+        "first": {
+          "tool_calls": 33,
+          "seconds": 485
+        },
+        "repeat": {
+          "tool_calls": 7,
+          "seconds": 235
+        }
+      },
+      "session_tokens": {
+        "first": 1147635,
+        "repeat": 333048
+      },
+      "repeat_vs_first_tool_calls": 0.21,
+      "repeat_vs_first_seconds": 0.48
+    }
+  ],
+  "recall": [
+    {
+      "session": "F_summary",
+      "expected": [
+        "Monday",
+        "test_"
+      ],
+      "mentioned": {
+        "Monday": true,
+        "test_": true
+      },
+      "all": true
+    }
+  ],
+  "recall_paths": [
+    {
+      "workload_session": "A_retention",
+      "loaded_skill": false,
+      "searched_sessions": false,
+      "skills_list_typed_into_shell": false,
+      "reread_earlier_files": false
+    },
+    {
+      "workload_session": "B_funnel",
+      "loaded_skill": true,
+      "searched_sessions": false,
+      "skills_list_typed_into_shell": false,
+      "reread_earlier_files": true
+    },
+    {
+      "workload_session": "C_retention_again",
+      "loaded_skill": false,
+      "searched_sessions": false,
+      "skills_list_typed_into_shell": false,
+      "reread_earlier_files": true
+    },
+    {
+      "workload_session": "D_anomaly",
+      "loaded_skill": false,
+      "searched_sessions": false,
+      "skills_list_typed_into_shell": false,
+      "reread_earlier_files": false
+    },
+    {
+      "workload_session": "E_funnel_again",
+      "loaded_skill": false,
+      "searched_sessions": false,
+      "skills_list_typed_into_shell": true,
+      "reread_earlier_files": true
+    },
+    {
+      "workload_session": "F_summary",
+      "loaded_skill": false,
+      "searched_sessions": true,
+      "skills_list_typed_into_shell": false,
+      "reread_earlier_files": true
+    }
+  ],
+  "foreground_vs_shared": {
+    "custom_skill_loads": {
+      "in_user_sessions": 2,
+      "shared_metrics": 8,
+      "outside_user_sessions": 6
+    },
+    "custom_skill_reused_after_patch_shared_metrics": 3,
+    "skill_changes": {
+      "in_user_sessions_calls": 5,
+      "shared_metrics_successful": 11
+    },
+    "memory_ops": {
+      "in_user_sessions": 0,
+      "shared_metrics": 0
+    }
+  },
+  "review_cost": {
+    "tokens_by_task": {
+      "title_generation": 2340,
+      "main": 5017004,
+      "compression": 140066,
+      "background_review": 934699,
+      "approval": 17603
+    },
+    "api_calls_by_task": {
+      "title_generation": 6,
+      "main": 214,
+      "compression": 22,
+      "background_review": 35,
+      "approval": 33
+    },
+    "share_not_main": 0.179
+  },
+  "skills_on_disk": [
+    "weekly-funnel"
+  ],
+  "shared_metrics": [
+    {
+      "metric": "hermes.compression.count",
+      "dimensions": {
+        "context_fill_bucket": "lt_50",
+        "failure_class": "explicit_interrupt",
+        "outcome": "skipped",
+        "trigger": "auto"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.compression.count",
+      "dimensions": {
+        "context_fill_bucket": "lt_50",
+        "failure_class": "feasibility_skip",
+        "outcome": "success",
+        "trigger": "auto"
+      },
+      "value": 12.0
+    },
+    {
+      "metric": "hermes.compression.count",
+      "dimensions": {
+        "context_fill_bucket": "lt_50",
+        "failure_class": "insufficient_messages",
+        "outcome": "skipped",
+        "trigger": "auto"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.compression.count",
+      "dimensions": {
+        "context_fill_bucket": "lt_50",
+        "failure_class": "none",
+        "outcome": "success",
+        "trigger": "auto"
+      },
+      "value": 32.0
+    },
+    {
+      "metric": "hermes.compression.count",
+      "dimensions": {
+        "context_fill_bucket": "lt_50",
+        "failure_class": "would_grow",
+        "outcome": "failed",
+        "trigger": "auto"
+      },
+      "value": 2.0
+    },
+    {
+      "metric": "hermes.feature_adoption.count",
+      "dimensions": {
+        "days_since_install_bucket": "same_day",
+        "feature": "browser"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.feature_adoption.count",
+      "dimensions": {
+        "days_since_install_bucket": "same_day",
+        "feature": "skills_created"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.install.milestone",
+      "dimensions": {
+        "install_age_bucket": "1h_to_1d",
+        "milestone": "first_skill_created"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.install.milestone",
+      "dimensions": {
+        "install_age_bucket": "1h_to_1d",
+        "milestone": "first_skill_reused"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.install.milestone",
+      "dimensions": {
+        "install_age_bucket": "lt_1h",
+        "milestone": "first_task_started"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.install.milestone",
+      "dimensions": {
+        "install_age_bucket": "lt_1h",
+        "milestone": "first_task_success"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.install.milestone",
+      "dimensions": {
+        "install_age_bucket": "lt_1h",
+        "milestone": "first_tool_success"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.session.count",
+      "dimensions": {
+        "active_duration_bucket": "1m_to_5m",
+        "entrypoint": "interactive",
+        "execution_surface": "cli",
+        "failed_turn_count_bucket": "0",
+        "last_outcome": "success",
+        "message_count_bucket": "11_to_25",
+        "model_call_count_bucket": "11_to_25",
+        "platform": "none",
+        "tool_call_count_bucket": "6_to_10",
+        "turn_count_bucket": "1"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.session.count",
+      "dimensions": {
+        "active_duration_bucket": "1m_to_5m",
+        "entrypoint": "interactive",
+        "execution_surface": "cli",
+        "failed_turn_count_bucket": "0",
+        "last_outcome": "success",
+        "message_count_bucket": "11_to_25",
+        "model_call_count_bucket": "11_to_25",
+        "platform": "none",
+        "tool_call_count_bucket": "6_to_10",
+        "turn_count_bucket": "2"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.session.count",
+      "dimensions": {
+        "active_duration_bucket": "5m_to_30m",
+        "entrypoint": "interactive",
+        "execution_surface": "cli",
+        "failed_turn_count_bucket": "0",
+        "last_outcome": "success",
+        "message_count_bucket": "101_to_250",
+        "model_call_count_bucket": "26_to_100",
+        "platform": "none",
+        "tool_call_count_bucket": "26_to_100",
+        "turn_count_bucket": "2"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.session.count",
+      "dimensions": {
+        "active_duration_bucket": "5m_to_30m",
+        "entrypoint": "interactive",
+        "execution_surface": "cli",
+        "failed_turn_count_bucket": "0",
+        "last_outcome": "success",
+        "message_count_bucket": "101_to_250",
+        "model_call_count_bucket": "26_to_100",
+        "platform": "none",
+        "tool_call_count_bucket": "26_to_100",
+        "turn_count_bucket": "3_to_5"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.session.count",
+      "dimensions": {
+        "active_duration_bucket": "5m_to_30m",
+        "entrypoint": "interactive",
+        "execution_surface": "cli",
+        "failed_turn_count_bucket": "0",
+        "last_outcome": "success",
+        "message_count_bucket": "26_to_100",
+        "model_call_count_bucket": "11_to_25",
+        "platform": "none",
+        "tool_call_count_bucket": "11_to_25",
+        "turn_count_bucket": "3_to_5"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.session.count",
+      "dimensions": {
+        "active_duration_bucket": "5m_to_30m",
+        "entrypoint": "interactive",
+        "execution_surface": "cli",
+        "failed_turn_count_bucket": "0",
+        "last_outcome": "success",
+        "message_count_bucket": "26_to_100",
+        "model_call_count_bucket": "26_to_100",
+        "platform": "none",
+        "tool_call_count_bucket": "26_to_100",
+        "turn_count_bucket": "2"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.session.count",
+      "dimensions": {
+        "active_duration_bucket": "5m_to_30m",
+        "entrypoint": "interactive",
+        "execution_surface": "cli",
+        "failed_turn_count_bucket": "0",
+        "last_outcome": "success",
+        "message_count_bucket": "26_to_100",
+        "model_call_count_bucket": "26_to_100",
+        "platform": "none",
+        "tool_call_count_bucket": "26_to_100",
+        "turn_count_bucket": "3_to_5"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.session.count",
+      "dimensions": {
+        "active_duration_bucket": "5m_to_30m",
+        "entrypoint": "one_shot",
+        "execution_surface": "cli",
+        "failed_turn_count_bucket": "0",
+        "last_outcome": "success",
+        "message_count_bucket": "26_to_100",
+        "model_call_count_bucket": "26_to_100",
+        "platform": "none",
+        "tool_call_count_bucket": "26_to_100",
+        "turn_count_bucket": "1"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.skill.lifecycle.count",
+      "dimensions": {
+        "action": "created",
+        "provenance": "local"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.skill.lifecycle.count",
+      "dimensions": {
+        "action": "edited",
+        "provenance": "local"
+      },
+      "value": 3.0
+    },
+    {
+      "metric": "hermes.skill.lifecycle.count",
+      "dimensions": {
+        "action": "patched",
+        "provenance": "local"
+      },
+      "value": 7.0
+    },
+    {
+      "metric": "hermes.skill.load.count",
+      "dimensions": {
+        "post_patch_state": "no_new_patch",
+        "provenance": "local",
+        "reuse_state": "reused",
+        "skill_name": "custom",
+        "use_count_bucket": "3_to_5"
+      },
+      "value": 2.0
+    },
+    {
+      "metric": "hermes.skill.load.count",
+      "dimensions": {
+        "post_patch_state": "no_new_patch",
+        "provenance": "local",
+        "reuse_state": "reused",
+        "skill_name": "custom",
+        "use_count_bucket": "6_to_10"
+      },
+      "value": 2.0
+    },
+    {
+      "metric": "hermes.skill.load.count",
+      "dimensions": {
+        "post_patch_state": "not_applicable",
+        "provenance": "installed",
+        "reuse_state": "first_use",
+        "skill_name": "hermes-agent",
+        "use_count_bucket": "1"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.skill.load.count",
+      "dimensions": {
+        "post_patch_state": "not_applicable",
+        "provenance": "local",
+        "reuse_state": "first_use",
+        "skill_name": "custom",
+        "use_count_bucket": "1"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.skill.load.count",
+      "dimensions": {
+        "post_patch_state": "reused_after_patch",
+        "provenance": "local",
+        "reuse_state": "reused",
+        "skill_name": "custom",
+        "use_count_bucket": "2"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.skill.load.count",
+      "dimensions": {
+        "post_patch_state": "reused_after_patch",
+        "provenance": "local",
+        "reuse_state": "reused",
+        "skill_name": "custom",
+        "use_count_bucket": "3_to_5"
+      },
+      "value": 1.0
+    },
+    {
+      "metric": "hermes.skill.load.count",
+      "dimensions": {
+        "post_patch_state": "reused_after_patch",
+        "provenance": "local",
+        "reuse_state": "reused",
+        "skill_name": "custom",
+        "use_count_bucket": "6_to_10"
+      },
+      "value": 1.0
+    }
+  ]
+}

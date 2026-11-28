@@ -1,0 +1,8 @@
+# Raw Hermes state holds full conversation text: never commit it.
+data/raw/
+*.db-wal
+*.db-shm
+.env
+__pycache__/
+.pytest_cache/
+.venv/

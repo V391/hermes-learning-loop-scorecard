@@ -1,0 +1,31 @@
+{
+  "sessions": 6,
+  "turns": 13,
+  "overcount_ratio": 1.93,
+  "insights_rows": 877,
+  "logical": 455,
+  "memory_fg": 0,
+  "memory_sm": 0,
+  "skill_saved_when_asked": [
+    "weekly-funnel"
+  ],
+  "skill_saved_unasked": [],
+  "E_loaded": false,
+  "E_shell": true,
+  "E_files": true,
+  "C_files": true,
+  "F_search": true,
+  "F_recall": true,
+  "C_calls": 0.56,
+  "C_secs": 0.41,
+  "E_calls": 0.21,
+  "E_secs": 0.48,
+  "review_tokens": 934699,
+  "all_tokens": 6111712,
+  "review_share": 0.153,
+  "loads_fg": 2,
+  "loads_sm": 8,
+  "changes_fg": 5,
+  "changes_sm": 11,
+  "reuse_after_patch": 3
+}

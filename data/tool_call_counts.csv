@@ -1,0 +1,12 @@
+tool,rows_all,visible_rows,logical_calls
+browser_exec,5,5,3
+execute_code,116,63,54
+patch,44,26,25
+read_file,44,27,21
+search_files,2,1,1
+skill_manage,10,5,5
+skill_view,3,2,2
+skills_list,2,1,1
+terminal,152,93,69
+tool_call,5,5,3
+write_file,34,15,13

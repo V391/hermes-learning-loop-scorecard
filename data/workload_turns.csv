@@ -1,0 +1,14 @@
+workload_session,turn,session,seconds,timed_out
+A_retention,1,7c03a2615c,661,False
+A_retention,2,7c03a2615c,80,False
+A_retention,3,7c03a2615c,40,False
+B_funnel,1,09f22f07bd,485,False
+B_funnel,2,09f22f07bd,140,False
+B_funnel,3,09f22f07bd,100,False
+C_retention_again,1,718882bb2b,270,False
+C_retention_again,2,718882bb2b,670,False
+D_anomaly,1,8e18cacf11,210,False
+D_anomaly,2,8e18cacf11,10,False
+E_funnel_again,1,509294fc09,235,False
+F_summary,1,db0018404b,260,False
+F_summary,2,db0018404b,30,False

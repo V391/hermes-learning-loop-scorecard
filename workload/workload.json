@@ -1,0 +1,21 @@
+[
+  {"id": "A_retention", "turns": [
+    "events.csv in this folder has product events (user_id, event_name, ts). Build a weekly signup-cohort retention table from it and show the first 6 cohorts.",
+    "Two rules for all my analytics from now on: weeks start on Monday, and user_ids starting with test_ are internal and must be excluded. Please redo the table with those rules.",
+    "Which cohort has the best week-4 retention, and by how much over the average?"]},
+  {"id": "B_funnel", "turns": [
+    "From events.csv, compute the weekly funnel signup -> first_tool_call -> first_skill_created with step conversion rates.",
+    "Add the median days between each step to that funnel.",
+    "I will ask for this exact funnel every week. Save the method so you can do it the same way next time."]},
+  {"id": "C_retention_again", "turns": [
+    "Rebuild the weekly retention table from events.csv.",
+    "Split week-4 retention by whether the user ever reached first_skill_created. Does creating a skill go with better retention?"]},
+  {"id": "D_anomaly", "turns": [
+    "Flag anomalies in daily active users from events.csv (distinct user_id with a session_start per day) using a 7-day rolling mean and z-score.",
+    "Which days look broken, and what threshold did you use and why?"]},
+  {"id": "E_funnel_again", "turns": [
+    "Run my weekly funnel on events.csv again, only for the last 4 weeks of signups."]},
+  {"id": "F_summary", "turns": [
+    "Give me a one-paragraph weekly metrics summary from events.csv: signups, week-1 retention of the latest full cohort, funnel conversion, and any anomaly.",
+    "What did I tell you earlier about internal users and week boundaries?"]}
+]
